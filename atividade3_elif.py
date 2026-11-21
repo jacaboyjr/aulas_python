@@ -12,11 +12,4 @@ elif idade >= 18 and (ingresso.lower() == "sim" or lista_vip.lower() == "sim"):
 else:
     print(f"Você não possui pré requisitos de entrada. ENTRADA NEGADA !!!")
 
-"""
-A entrada é permitida se a pessoa tem idade maior ou igual a 18 anos e tem ingresso.
-Se a pessoa tem menos de 18 anos, só pode entrar com autorização dos pais e ingresso.
-Pessoas com idade menor que 12 anos não podem entrar de jeito nenhum
-Se a pessoa disser que está na lista VIP, pode entrar mesmo sem ingresso.
-Caso contrário, a entrada deve ser negada.
-"""
 

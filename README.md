@@ -1,3 +1,3 @@
 # aulas_python
 
-Atividades desenvolvidas para fixação e aprendizagem em Python
+Atividades desenvolvidas para fixação e aprendizagem em Python.
