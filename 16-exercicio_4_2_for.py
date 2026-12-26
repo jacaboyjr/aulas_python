@@ -1,6 +1,7 @@
 perguntas = ["Qual é a capital do Brasil?", "Quantos dias tem uma semana?", "De que cor é o céu em um dia limpo?"]
 respostas = ["brasilia", "7", "azul"]
 respostas_alternativas = ["brasília", "sete", "azul"]
+acertos = 0
 
 
 for indice in range(len(perguntas)):
@@ -9,11 +10,15 @@ for indice in range(len(perguntas)):
     resposta_jogador = input("Digite sua resposta para a pergunta acima: ").lower().strip()
     if resposta_jogador == respostas[indice] or (resposta_jogador == respostas_alternativas[indice]):
         print(f"Parabens você acertou!!!")
+        acertos += 1
     elif resposta_jogador == "":
         print(f"Você não escreveu uma resposta válida.")
     else:
         print(f"Infelizmente você errou :( , resposta certa: {respostas[indice]} ")
- 
+
+print(f"Quantidade de acertos = {acertos}")
+
+
 
 
 
